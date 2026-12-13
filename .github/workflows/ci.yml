@@ -3,7 +3,6 @@ name: SwordForge CI
 on:
   pull_request:
   push:
-    branches: [master, main]
 
 permissions:
   contents: read
