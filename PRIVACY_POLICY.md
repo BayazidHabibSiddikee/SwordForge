@@ -12,7 +12,7 @@ SwordForge requests access to your Google Drive to allow you to browse, open, an
 - SwordForge operates **entirely locally** on your device.
 - We do not transmit, upload, or store your Google Drive files on any remote servers owned by SwordForge.
 - We do not share your Google Drive data with any third parties.
-- Access to your Google Drive (`drive.readonly` and `drive.file` scopes) is strictly used to fetch the files you request so you can read and edit them locally on your phone.
+- Access to your Google Drive (drive.readonly and drive.file scopes) is strictly used to fetch the files you request so you can read and edit them locally on your phone.
 
 ## 3. Data Retention
 Because SwordForge is a local application, your Google Drive files remain on your device only for as long as they are cached for viewing or editing. We do not retain copies of your cloud files.

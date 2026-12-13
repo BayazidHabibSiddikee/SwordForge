@@ -9,12 +9,12 @@ By downloading, installing, or using the SwordForge application ("the App"), you
 SwordForge is a local file manager and document editing application for Android devices. It allows users to organize local files and optionally connect to third-party cloud services (such as Google Drive) to view and edit personal documents.
 
 ## 3. User Responsibilities
-- You are solely responsible for the files and data you manage, edit, or delete using SwordForge.
+- You are solely responsible for the files and data you manage, edit, or delete using the App.
 - You agree not to use the App for any illegal or unauthorized purpose.
 - When connecting to Google Drive or other third-party services, you must also comply with their respective Terms of Service.
 
 ## 4. Third-Party Services
-SwordForge uses the Google Drive API to provide cloud storage access. We do not own, control, or assume responsibility for the availability, security, or reliability of Google's servers. 
+SwordForge uses the Google Drive API to provide cloud storage access. We do not own, control, or assume responsibility for the availability, security, or reliability of Google's servers.
 
 ## 5. Disclaimer of Warranties
 SwordForge is provided on an "AS IS" and "AS AVAILABLE" basis. We make no warranties, expressed or implied, regarding the App's operation, file safety, or compatibility with your device. You use the App at your own risk. We strongly recommend keeping backups of your important files.
