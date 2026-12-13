@@ -167,9 +167,7 @@ private fun FileBrowser(
                 "Your files will appear here after you select a folder.",
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
-            return
-        }
-
+        } else {
         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             Column(modifier = Modifier.weight(1f)) {
                 Text(directory.name ?: "Folder", style = MaterialTheme.typography.titleMedium)
@@ -226,6 +224,7 @@ private fun FileBrowser(
                 }
             }
         }
+        }
     }
 }
 
@@ -257,8 +256,7 @@ private fun StudyWorkspace(file: DocumentFile?, onBrowse: () -> Unit) {
                     Button(onClick = onBrowse) { Text("Browse files") }
                 }
             }
-            return
-        }
+        } else {
 
         Text(file.name ?: "Document", style = MaterialTheme.typography.titleMedium)
         DocumentPreview(file)
@@ -281,6 +279,7 @@ private fun StudyWorkspace(file: DocumentFile?, onBrowse: () -> Unit) {
                     saved = true
                 }) { Text("Save notes") }
             }
+        }
         }
     }
 }
